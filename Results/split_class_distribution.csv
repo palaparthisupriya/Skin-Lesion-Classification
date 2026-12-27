@@ -1,0 +1,8 @@
+Index,Class,Diagnosis,Train,Train (%),Val,Val (%),Test,Test (%)
+0,akiec,Actinic keratoses / Bowen's disease,196,3.26,33,3.29,98,3.26
+1,bcc,Basal cell carcinoma,307,5.11,52,5.19,155,5.16
+2,bkl,Benign keratosis-like lesions,659,10.97,110,10.98,330,10.98
+3,df,Dermatofibroma,70,1.17,11,1.1,34,1.13
+4,mel,Melanoma,668,11.12,111,11.08,334,11.11
+5,nv,Melanocytic nevi,4022,66.96,670,66.87,2013,66.97
+6,vasc,Vascular lesions,85,1.42,15,1.5,42,1.4
