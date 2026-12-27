@@ -1,0 +1,10 @@
+Model: ResNet50 - Progressive Fine-Tuning
+Selected Stage: Stage 3
+
+Test Accuracy: 80.04%
+Balanced Accuracy: 58.27%
+Macro Precision: 62.56%
+Macro Recall: 58.27%
+Macro F1-Score: 59.94%
+Weighted F1-Score: 79.71%
+Test Images: 3006
